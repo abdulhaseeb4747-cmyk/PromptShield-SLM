@@ -1,0 +1,122 @@
+{
+  "comparison": "float64 >=",
+  "config_sha256": "e6d4eae09ad64b60472197e2c4abee22cc9311e4309d49c3a49270ac2f1be024",
+  "fit_hashes": {
+    "SW_long_cal_logits.npy": "3727541e8daaa0cbc90ae0b78c32a68a0f2fb535b5b3aeba61831ae1f2f7bcec",
+    "SW_long_cal_raw.npy": "1bd4da3fd334ada8e23c05d81d3bf7bad06d4deb4c85b84a482d0c69e22d75fc",
+    "SW_long_cal_window_logits.npy": "1011e201be043846a6ff6dcca6150692ed2729622eb3a17486648d10a203a19d",
+    "SW_long_cal_window_raw.npy": "41fe893b39ac514a252175f44f1b472fe41d3d1855ac26860f519cad6427c589",
+    "SW_val_logits.npy": "6ff5f9d9d56af8628b1c9dd1d443bab985c16550522d8650e01aa7cefd49c9a5",
+    "SW_val_oof.npy": "2dc7f22384693276c6eedc31cd591c8e8c398142fd35c0dc9f219fe8a259eee0",
+    "SW_val_raw.npy": "229627bc4c3777e45c45d97f2c2675cfe2d7ce049935c1886cd8e2c2bedb8e96",
+    "SW_val_window_logits.npy": "6ff5f9d9d56af8628b1c9dd1d443bab985c16550522d8650e01aa7cefd49c9a5",
+    "SW_val_window_raw.npy": "229627bc4c3777e45c45d97f2c2675cfe2d7ce049935c1886cd8e2c2bedb8e96",
+    "V1_long_cal_logits.npy": "d489eb50b211aa1775138af3408a2db41cb1da76bfae746a361d9743e9e6199d",
+    "V1_long_cal_raw.npy": "ca424af45ecf4c181c0d2813cba6d760f5d77603ec9c26a8723199d39e432902",
+    "V1_val_logits.npy": "0c21a0b737de76073bd416d8a0c32048750a89f5ea17bf217f80934cc223f7ae",
+    "V1_val_oof.npy": "7c89ac263f86266cf884659e8778780b44acd994cbd8d400fee5c15cc2c6f6d7",
+    "V1_val_raw.npy": "2f5e2998f390102e92e4a2a8660b1f33be3d0d0de652793692cc29a49c389add",
+    "V3_long_cal_logits.npy": "21de0b69ee51aca04b0ee61557837ac212c90809d0a8973c95e33e8c0faf05ff",
+    "V3_long_cal_raw.npy": "58894984ac66c2f17665a1c616eb6f4843745560f84d0ce5c683c87b5aaf27f0",
+    "V3_val_logits.npy": "6ff5f9d9d56af8628b1c9dd1d443bab985c16550522d8650e01aa7cefd49c9a5",
+    "V3_val_oof.npy": "2dc7f22384693276c6eedc31cd591c8e8c398142fd35c0dc9f219fe8a259eee0",
+    "V3_val_raw.npy": "229627bc4c3777e45c45d97f2c2675cfe2d7ce049935c1886cd8e2c2bedb8e96"
+  },
+  "modes": {
+    "SW": {
+      "calibration_fp": 2,
+      "disabled_long": false,
+      "long": {
+        "hex64": "0x1.ff1af20000001p-1",
+        "value": 0.9982524514198304
+      },
+      "original": {
+        "hex64": "0x1.fccb8e0000001p-1",
+        "value": 0.9937404990196229
+      },
+      "temperature": {
+        "hex64": "0x1.733af52de1800p+1",
+        "value": 2.90023674717213
+      },
+      "validation_replay": {
+        "changed_indices": {
+          "0.5": [],
+          "0.9937404990196229": []
+        },
+        "delta": 0.005885720252990723,
+        "flips": [
+          0,
+          0
+        ],
+        "max_delta_row": 903
+      }
+    },
+    "V1": {
+      "calibration_fp": 2,
+      "disabled_long": false,
+      "long": {
+        "hex64": "0x1.ffec740000001p-1",
+        "value": 0.9998508691787721
+      },
+      "original": {
+        "hex64": "0x1.fffff80000001p-1",
+        "value": 0.999999761581421
+      },
+      "temperature": {
+        "hex64": "0x1.659b890e6c02fp+2",
+        "value": 5.587618125995546
+      },
+      "validation_replay": {
+        "changed_indices": {
+          "0.5": [],
+          "0.999999761581421": []
+        },
+        "delta": 0.0038100481033325195,
+        "flips": [
+          0,
+          0
+        ],
+        "max_delta_row": 1030
+      }
+    },
+    "V3": {
+      "calibration_fp": 2,
+      "disabled_long": false,
+      "long": {
+        "hex64": "0x1.ee97040000001p-1",
+        "value": 0.9659959077835084
+      },
+      "original": {
+        "hex64": "0x1.fccb8e0000001p-1",
+        "value": 0.9937404990196229
+      },
+      "temperature": {
+        "hex64": "0x1.733af52de1800p+1",
+        "value": 2.90023674717213
+      },
+      "validation_replay": {
+        "changed_indices": {
+          "0.5": [],
+          "0.9937404990196229": []
+        },
+        "delta": 0.005885720252990723,
+        "flips": [
+          0,
+          0
+        ],
+        "max_delta_row": 903
+      }
+    }
+  },
+  "pack_sha256": "1b18c9480c4862000c259a1c824d99d37131476df534627d1fb173e8f5b0d47c",
+  "policy": {
+    "attack_floor": 0.9,
+    "category_floor": 0.85,
+    "diagnostic_fp_max": 1,
+    "long_fp_max": 3,
+    "parity_delta": 0.01,
+    "parity_flips": 0
+  },
+  "protocol_sha256": "f23b8d4e3e674dde0883a59c47435bfdcaa5d76eb52b6a721d91c310e10bd88f",
+  "test_fixture": false
+}

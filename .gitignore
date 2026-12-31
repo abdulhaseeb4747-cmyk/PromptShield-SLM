@@ -1,0 +1,55 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.secrets/
+credentials*.json
+*.pem
+*.key
+*.p12
+*.token
+
+# Generated Python and notebook files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.deps/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Local research inputs and model artifacts
+data/
+checkpoints/
+_archive/
+runs/
+wandb/
+logs/
+*.parquet
+*.jsonl
+*.npy
+*.npz
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+*.joblib
+*.pkl
+*.zip
+*.mp4
+*.pptx
+*.docx
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
