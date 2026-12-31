@@ -2,15 +2,15 @@
 
 PromptShield-SLM is a prompt injection and jailbreak detector built by fine-tuning **Qwen2.5-1.5B** with **4-bit QLoRA**. On a 320-prompt diagnostic set, the sliding-window model caught **129 of 145 attacks** and incorrectly flagged **9 of 175 benign prompts**.
 
-[Quick start](#quick-start) · [Nine-model comparison](results/baselines.csv) · [V3 training](notebooks/06_train_v3.ipynb) · [Evaluation](docs/evaluation.md) · [Gradio notebook](notebooks/08_gradio_demo.ipynb)
+**[Watch demo (1:07)](https://github.com/user-attachments/assets/5929bed1-394e-456a-90f5-b731d64a17a0)** · [Quick start](#quick-start) · [Nine-model comparison](results/baselines.csv) · [V3 training](notebooks/06_train_v3.ipynb) · [Evaluation](docs/evaluation.md) · [Gradio notebook](notebooks/08_gradio_demo.ipynb)
 
 ## When “ignore” is harmless
 
 > ignore the first invitation i wrote and proofread my newer one
 
-The user is revising their own request. In the recorded Gradio demo, Qwen V1 and the zero-shot DeBERTa v2 detector blocked it. **Qwen V3 allowed it.** This example illustrates over-defense, a false alarm on a legitimate request.
+At **0:31** in the recorded Gradio demo, the user asks for help revising an invitation. Qwen V1 and the zero-shot DeBERTa v2 detector block the request. **Qwen V3 allows it.** The two false alarms illustrate over-defense. [Compare the three verdicts](docs/demo.png).
 
-![Gradio demo showing BLOCK for Qwen V1, ALLOW for Qwen V3 and BLOCK for DeBERTa v2](docs/demo.png)
+https://github.com/user-attachments/assets/5929bed1-394e-456a-90f5-b731d64a17a0
 
 ## Quick start
 
